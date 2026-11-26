@@ -1,0 +1,25 @@
+[
+  {
+    "employee_id": 3,
+    "first_name": "Alice",
+    "last_name": "Johnson",
+    "address": {
+      "street": "789 Maple St",
+      "city": "Capital City",
+      "state": "IL",
+      "zip": "62704"
+    }
+  },
+  {
+    "employee_id": 4,
+    "first_name": "Bob",
+    "last_name": "Brown",
+    "address": {
+      "street": "101 Pine St",
+      "city": "Ogdenville",
+      "state": "IL",
+      "zip": "62001"
+    }
+  }
+]
+

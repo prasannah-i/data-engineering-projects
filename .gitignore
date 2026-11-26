@@ -1,0 +1,26 @@
+# Mac files
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark generated output
+**/output/
+**/_SUCCESS
+**/*.crc
+
+# LocalStack generated data and credentials
+**/localstack-data/
+
+# IDE files
+.idea/
+.vscode/
